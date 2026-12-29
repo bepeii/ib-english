@@ -78,7 +78,7 @@ svg.i { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-widt
 .demo { background: var(--beige-warm); color: var(--navy-deep); font-size: 13px; font-weight: 600; text-align: center; padding: calc(6px + env(safe-area-inset-top)) 16px 6px; }
 label { display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500; }
 input, select { min-height: 52px; border: 1.5px solid var(--garis); border-radius: 12px; background: var(--bg); padding: 10px 14px; font-size: 16px; font-weight: 400; width: 100%; }
-input.pin { font-size: 24px; letter-spacing: .3em; text-align: center; }
+input.pin { -webkit-text-security: disc; font-size: 24px; letter-spacing: .3em; text-align: center; }
 dialog { border: 0; border-radius: 20px; padding: 24px; width: min(420px, calc(100vw - 32px)); background: var(--bg); color: var(--fg); }
 dialog::backdrop { background: rgb(8 18 33 / .6); }
 .ipa { font-size: 20px; font-family: 'Segoe UI', 'Noto Sans', 'Helvetica Neue', Arial, sans-serif; }
