@@ -25,7 +25,7 @@ export function urlSah(u) {
   return location.hostname === 'localhost' && u.startsWith(location.origin);
 }
 
-export async function panggil(aksi, isi = {}, { url = status.url, batas = 45000 } = {}) {
+export async function panggil(aksi, isi = {}, { url = status.url, batas = 60000 } = {}) {
   if (!navigator.onLine) throw new Galat('JARINGAN');
   const henti = new AbortController();
   const t = setTimeout(() => henti.abort(), batas);
