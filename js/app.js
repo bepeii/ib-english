@@ -82,8 +82,8 @@ let kuotaHabis = false;
 function halMasuk(galat = '') {
   const u = A.status.url;
   tampil(`<main class="muka">${logo}<h1 tabindex="-1">IB English</h1><form class="tumpuk l" data-f="masuk">
-    ${u ? '' : `<label>Alamat backend (URL /exec dari Apps Script)<input name="url" type="url" required value="${esc(u)}" placeholder="https://script.google.com/macros/s/…/exec" autocomplete="off"></label>`}
-    <label>PIN<input class="pin" name="pin" type="password" inputmode="numeric" pattern="[0-9]{6,12}" title="6 sampai 12 angka" required autocomplete="current-password"></label>
+    ${u ? '' : `<label>Alamat backend (URL /exec dari Apps Script)<input name="url" type="url" inputmode="url" required value="${esc(u)}" placeholder="https://script.google.com/macros/s/…/exec" autocomplete="off"></label>`}
+    <label>PIN<input class="pin" name="pin" type="text" inputmode="numeric" pattern="[0-9]{6,12}" maxlength="12" title="6 sampai 12 angka" required autocomplete="off"></label>
     <div id="kabar" role="alert">${galat ? `<div class="kabar galat">${esc(galat)}</div>` : ''}</div>
     <button class="btn utama">Masuk</button></form>
     <div class="tumpuk">${u ? '<button class="btn teks" data-a="ubahUrl">Ubah alamat backend</button>' : ''}<button class="btn teks" data-a="demo">Coba mode demo dulu</button></div></main>`);
