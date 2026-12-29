@@ -1,5 +1,5 @@
 // Naikkan VERSI setiap kali mengubah berkas aplikasi atau audio.
-const VERSI = 'ib-english-1';
+const VERSI = 'ib-english-2';
 const INTI = ['./', 'index.html', 'config.js', 'manifest.webmanifest', 'css/app.css', 'js/app.js', 'js/api.js', 'js/simpan.js', 'js/suara.js', 'data/materi.json', 'fonts/montserrat.woff2', 'icons/icon-192.png', 'icons/favicon-32.png'];
 const segar = (u) => new Request(u, { cache: 'reload' });
 
